@@ -1,0 +1,27 @@
+{
+  "name": "supervisor",
+  "version": "1.0.0",
+  "description": "LangGraph Supervisor for Euroconsumers AI Platform",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^5.1.4",
+    "@hono/node-server": "^1.13.7",
+    "@langchain/core": "^0.3.31",
+    "@langchain/langgraph": "^0.2.43",
+    "@langchain/openai": "^0.3.16",
+    "dotenv": "^16.4.7",
+    "hono": "^4.6.14",
+    "langsmith": "^0.3.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
